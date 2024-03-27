@@ -51,3 +51,23 @@ Aan de hand van Krijn's workshop hebben wij de html opgedeeld in een `<section>`
 ## 4. HTML test 
 **Test deze HTML versie op verschillende browsers en devices.:**
 
+Ik heb de HTML getest in Firefox en dit zag er uit zoals het zou moeten.
+
+## 5. CSS
+**Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports:**
+
+Ik heb alle basic CSS toegevoegd aan de elementen. Het belangrijkste zoals `display: flex;`, `scroll-snap-type` en `overflow: auto` op de `<section>` en `scroll-snap-align: center` op de `<articles>`.
+
+Om de scrollbar weg te halen op browsers waar het ondersteund wordt gebruik ik `@supports`:
+```CSS
+@supports(scrollbar-width: none) {
+	section {
+		scrollbar-width:none;
+	}
+}
+```
+
+## 6. CSS test
+**Test deze “enhanced” versie op verschillende browsers en devices:**
+
+
