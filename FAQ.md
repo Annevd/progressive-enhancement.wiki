@@ -42,3 +42,7 @@ Het plusje naar kruisje is helaas niet gelukt, maar omdat dit toch maar een _enh
 # 8. Enhanced test
 
 Ik heb deze versie met _enhanced_ CSS getest in Chrome en Firefox en dit ziet er ook uit en werkt zoals het hoort.
+
+# Bronnen
+
+- [`<details>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)
