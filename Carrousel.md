@@ -1,10 +1,10 @@
 ## 1. Beschrijving
-** Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen:**
+**Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen:**
 
 De _core funtionaliteit_ bij deze carrousel is het scrollen door een rij van articles of andere elementen. Als _enhancements_ heb je bijvoorbeeld de `scroll snap` en de knoppen om de carrousel daarmee te besturen.
 
 ## 2. Schets
-**2. Schets het component en de interactie:**
+**Schets het component en de interactie:**
 
 ![IMG_9410](https://github.com/Annevd/progressive-enhancement/assets/144004647/b1039755-639f-4952-86fa-86ceafe2eae5)
 
