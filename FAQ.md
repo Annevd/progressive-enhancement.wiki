@@ -34,6 +34,11 @@ Ik heb deze versie met basic CSS getest in Chrome en Firefox en dit ziet er ook 
 # 7. Extra CSS & Js
 **Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection:**
 
-Als extra _enhancement_ heb ik het driehoekje veranderd in een plusje en die geanimeerd tot een kruise, en ervoor gezorgd dat de achtergrond van de summary zo breed blijft als de tekst.
+Als extra _enhancement_ heb ik ervoor gezorgd dat de achtergrond van de summary zo breed blijft als de tekst.
+Het plusje naar kruisje is helaas niet gelukt, maar omdat dit toch maar een _enhancement_ is maakt het verder niet uit voor de functionaliteit!
+
+![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/e945f90a-0551-46df-ac5e-1ac784b67869)
 
 # 8. Enhanced test
+
+Ik heb deze versie met _enhanced_ CSS getest in Chrome en Firefox en dit ziet er ook uit en werkt zoals het hoort.
