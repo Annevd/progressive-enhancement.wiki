@@ -11,7 +11,14 @@ De _core functionaliteit_ van dit component is het in en uit kunnen klappen van 
 # 3. HTML
 **Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse):**
 
+De `<nav>` voor dit menu was al gegeven. Het enige wat ik heb toegevoegd is een link om het menu te openen met een `href = "#menu"` en een `id = "menu"` op de nav.
+
 # 4. HTML test
+
+De HTML werkt in Chrome én Firefox.
+
+![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/1991f03d-04b9-40fc-8918-d276a814c46d)
+
 
 # 5. CSS
 **Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports:**
