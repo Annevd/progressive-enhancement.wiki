@@ -2,8 +2,52 @@ Welcome to the progressive-enhancement wiki!
 
 # Carrousel
 
-**1. Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen:**
+## 1. Beschrijving
+** Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen:**
 
 De _core funtionaliteit_ bij deze carrousel is het scrollen door een rij van articles of andere elementen. Als _enhancements_ heb je bijvoorbeeld de `scroll snap` en de knoppen om de carrousel daarmee te besturen.
 
+## 2. Schets
 **2. Schets het component en de interactie:**
+
+![IMG_9410](https://github.com/Annevd/progressive-enhancement/assets/144004647/b1039755-639f-4952-86fa-86ceafe2eae5)
+
+## 3. HTML
+**Laag 1: Onderzoek welke HTML je voor de _core functionaliteit_ nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse):**
+
+Aan de hand van Krijn's workshop hebben wij de html opgedeeld in een `<section>` met `<article>`'s met daarin `<blockquotes>`. Overigens denk ik dat je in plaats van `<section>` ook een `<ul>` had kunnen gebruiken met `<li>`'s.
+
+**Dit is de HTML:**
+```HTML
+<section>
+	<article>
+		<blockquote>“Websites leren bouwen, én praktijkervaring opdoen?”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“FDND is de enige HBO-opleiding voor Frontend Development in Nederland, in twee jaar stomen wij jou klaar voor het werkveld”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“Je werkt bij ons aan échte projecten voor échte opdrachtgevers”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“In het studiomodel werken studenten onder begeleiding van coaches en experts uit het vakgebied aan praktijkgerichte opdrachten”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“Bij FDND leer je websites bouwen en andere belangrijke skills die jij in de praktijk toe kan passen”</blockquote>
+	</article>
+	
+	<article>
+		<blockquote>“Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5”</blockquote>
+	</article>
+</section>
+<button>Vorige</button>
+<button>Volgende</button>
+```
+
+## 4. HTML test 
+**Test deze HTML versie op verschillende browsers en devices.:**
+
