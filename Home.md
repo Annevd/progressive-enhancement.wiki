@@ -70,4 +70,9 @@ Om de scrollbar weg te halen op browsers waar het ondersteund wordt gebruik ik `
 ## 6. CSS test
 **Test deze “enhanced” versie op verschillende browsers en devices:**
 
+Ik heb deze versie getest op Firefox en Chrome en het werkt zoals het zou moeten. Je kan scrollen door te swipen en de scroll snap werkt ook.
 
+## 7. Extra CSS & Js
+**Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection:**
+
+Om ervoor te zorgen dat je ook op de knoppen kan klikken om door de articles te scrollen heb ik gebruik gemaakt van Javascript.
