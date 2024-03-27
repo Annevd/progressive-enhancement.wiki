@@ -1,8 +1,12 @@
 # 1. Beschrijving
 **Beschrijf in eigen woorden wat dit component is, en wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen:**
 
+De _core functionaliteit_ van dit component is het in en uit kunnen klappen van een simpel hamburger menu.
+
 # 2. Schets
 **Schets het component en de interactie:**
+
+![IMG_9413](https://github.com/Annevd/progressive-enhancement/assets/144004647/dc417d7d-cc8a-40f3-9893-958fde266022)
 
 # 3. HTML
 **Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt, maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse):**
@@ -21,3 +25,5 @@
 # 8. Enhanced test
 
 # Bronnen
+
+- [:target](https://developer.mozilla.org/en-US/docs/Web/CSS/:target)
