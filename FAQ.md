@@ -20,9 +20,20 @@ Ik heb mijn HTML in Chrome en Firefox getest en het ziet er in beide browser uit
 ![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/cf4308db-3cb6-4e2a-abf4-a9c8147768f2)
 
 # 5. CSS
+**Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports:**
+
+Ik heb vervolgens basic CSS toegevoegd om de details `margin`, een `background`, een `border`, een `cursor: pointer`, etc. te geven.
 
 # 6. CSS test
+**Test deze “enhanced” versie op verschillende browsers en devices.:**
+
+Ik heb deze versie met basic CSS getest in Chrome en Firefox en dit ziet er ook uit zoals het hoort.
+
+![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/ba2fdd55-3592-4747-8478-253fbb629b4f)
 
 # 7. Extra CSS & Js
+**Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection:**
+
+Als extra _enhancement_ heb ik het driehoekje veranderd in een plusje en die geanimeerd tot een kruise, en ervoor gezorgd dat de achtergrond van de summary zo breed blijft als de tekst.
 
 # 8. Enhanced test
