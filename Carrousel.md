@@ -111,7 +111,7 @@ De `left` property in de scrollBy functie specificeert de hoeveelheid die het ho
 
 De `offsetWidth` property geeft de breedte van het carrousel element terug, inclusief padding, border en scrollbar. Deze wordt dan gebruikt om te bepalen hoeveel er gescrollt moet worden. De negatieve waarde wordt gebruikt om naar links te scrollen, en de positieve waarde om naar rechts te scrollen.
 
-## Enhanced test
+## 8. Enhanced test
 **Test deze “enhanced” versie(s) op verschillende browsers en devices:**
 
 Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten. Je kan swipen en klikken op de knoppen om door de carrousel heen te gaan. Ook de scrollbar is weg op deze versies van Chrome en Firefox door de `@supports` query.
