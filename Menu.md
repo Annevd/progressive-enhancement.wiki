@@ -23,8 +23,14 @@ De HTML werkt in Chrome én Firefox.
 # 5. CSS
 **Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en @supports:**
 
+Ik heb basic CSS toegevoegd aan de `<nav>` zoals `position: fixed;`, een `background`, etc. Ook hebben de links alvast wat `padding`, `margin` en een hover.
+
 # 6. CSS test
 **Test deze “enhanced” versie op verschillende browsers en devices.:**
+
+Dit werkt op Chrome én Firefox.
+
+![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/ab56dabe-9376-4422-a5c9-715ecd9c6fec)
 
 # 7. Extra CSS & Js
 **Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection:**
