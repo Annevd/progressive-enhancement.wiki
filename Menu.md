@@ -35,13 +35,13 @@ Dit werkt op Chrome én Firefox.
 # 7. Extra CSS & Js
 **Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection:**
 
-Als laatste laag heb ik hovers en focus states toegevoegd, en heb ik via `transform: translateX(-100%)` de nav weggeschoven naar links. Als je vervolgens op de "open menu" knop klikt schuift het menu open door `:target` `transform: translateX(0)` in de CSS. Met een transition op de nav schuift het op een mooiere manier binnen je view.
+Als laatste laag heb ik hovers en focus states toegevoegd, en heb ik via `transform: translateX(-100%)` de nav weggeschoven naar links. Als je vervolgens op de "open menu" knop klikt schuift het menu open door `:target` `transform: translateX(0)` in de CSS. Met een transition op de nav schuift het op een mooiere manier binnen je view. Ook krijgt de `<main>` een donkere overlay als het menu open staat.
 
 # 8. Enhanced test
 
 Ook dit werkt in Firefox én in Chrome
 
-![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/78893435-679d-4728-9084-f8390e9279ba)
+![image](https://github.com/Annevd/progressive-enhancement/assets/144004647/e9dae560-b0f9-47f1-8fa3-b42a184499d3)
 
 
 # Bronnen
