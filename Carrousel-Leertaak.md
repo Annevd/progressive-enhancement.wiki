@@ -81,3 +81,40 @@ Ik heb alle basic CSS toegevoegd aan de elementen en de `div`'s. De bolletjes he
 **Test deze “enhanced” versie op verschillende browsers en devices:**
 
 Ik heb deze versie getest op Firefox en Chrome en het werkt zoals het zou moeten. Je kan scrollen door te swipen en de scroll snap werkt ook. De paginatie werkt zonder Javascript natuurlijk nog niet. De vormgeving van de bolletjes ziet er wel al goed uit.
+
+## 7. Extra CSS & Js
+
+**Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, @supports en feature detection:**
+
+Om ervoor te zorgen dat de carrousel ook de besturen is met de pijltjes knoppen op je toetsenbord, en dat de paginatie animeert wanneer je dit doet, heb ik gebruik gemaakt van Javascript.
+
+Om ervoor te zorgen dat de carroussel ook bestuurbaar is met de pijltjes op je toetsenbord, heb ik gebruik gemaakt van 2 extra `eventListeners` met de `event keys` `arrowLeft` en `arrowRight`. Daarin zit dezelfde functionaliteit van de carrousel als in het `click` event. 
+
+Om te checken of het om `arrowLeft` of `arrowRight` gaat, heb ik gebruik gemaakt van een `switch` statement.  Dit is een manier om een variabele te vergelijken met verschillende waarden en op basis daarvan verschillende blokken code uit te voeren. Het is een alternatief voor meerdere `if...else if...else` statements.
+
+**Code met uitleg:**
+```JS
+document.addEventListener("keydown", function (event) {
+      switch(event.key) {
+          case 'ArrowLeft': //Als het pijltje naar links wordt ingedrukt, voer dan onderstaande code uit
+              if (carrousel.scrollLeft > 0) { //Als er nog content links is buiten je view, voer dan onderstaande code uit
+                  carrousel.scrollBy({ //Voorgaande carrousel logica
+                      left: -storyWidth.offsetWidth,
+                      behavior: "smooth",
+                  });
+              }
+              break;
+          case 'ArrowRight': //Als het pijltje naar rechts wordt ingedrukt, voer dan onderstaande code uit
+              if (carrousel.scrollLeft + carrousel.clientWidth < carrousel.scrollWidth) { //Als de huidige horizontale scrollpositie van de carrousel (carrousel.scrollLeft) plus de zichtbare breedte van de carousel (carrousel.clientWidth) kleiner is dan de totale breedte van alle inhoud binnen de carousel (carrousel.scrollWidth),
+//voer dan onderstaande code uit
+                  carrousel.scrollBy({ //Voorgaande carrousel logica
+                      left: storyWidth.offsetWidth,
+                      behavior: "smooth",
+                  });
+              }
+              break;
+      }
+  });
+```
+
+Om de paginatie te animeren heb ik gebruik gemaakt van verschillende classes en keyframe animaties
