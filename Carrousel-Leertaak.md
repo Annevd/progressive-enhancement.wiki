@@ -118,9 +118,12 @@ document.addEventListener("keydown", function (event) {
 ```
 
 Om de paginatie te animeren heb ik gebruik gemaakt van verschillende classes en keyframe animaties. 
+
+Tot slot heb ik ervoor gezorgd dat de animatie niet gebeurd als er geen content meer links of rechts is om te scrollen.
+
 Voor een uitgebreide uitleg van de code verwijs ik je door naar de [wiki van mijn leertaak](https://github.com/Annevd/pleasurable-ui/wiki/%F0%9F%93%82-Werklog#pleasurable-carrousel-progressive-enhancement).
 
-## 8. Enhanced
+## 8. Enhanced test
 
 **Test deze “enhanced” versie(s) op verschillende browsers en devices:**
 
