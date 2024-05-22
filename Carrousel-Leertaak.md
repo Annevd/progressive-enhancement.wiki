@@ -117,4 +117,5 @@ document.addEventListener("keydown", function (event) {
   });
 ```
 
-Om de paginatie te animeren heb ik gebruik gemaakt van verschillende classes en keyframe animaties
+Om de paginatie te animeren heb ik gebruik gemaakt van verschillende classes en keyframe animaties. 
+Voor een uitgebreide uitleg van de code verwijs ik je door naar de [wiki van mijn leertaak](https://github.com/Annevd/pleasurable-ui/wiki/%F0%9F%93%82-Werklog#pleasurable-carrousel-progressive-enhancement).
