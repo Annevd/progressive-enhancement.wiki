@@ -119,3 +119,13 @@ document.addEventListener("keydown", function (event) {
 
 Om de paginatie te animeren heb ik gebruik gemaakt van verschillende classes en keyframe animaties. 
 Voor een uitgebreide uitleg van de code verwijs ik je door naar de [wiki van mijn leertaak](https://github.com/Annevd/pleasurable-ui/wiki/%F0%9F%93%82-Werklog#pleasurable-carrousel-progressive-enhancement).
+
+## 8. Enhanced
+
+**Test deze “enhanced” versie(s) op verschillende browsers en devices:**
+
+Ik heb deze versie getest op Chrome en Firefox en het werkt zoals het zou moeten. Je kan swipen en klikken op de knoppen om door de carrousel heen te gaan. Ook kan je nu de pijltjes knoppen op je toetsen bord gebruiken en heeft de paginatie een leuke animatie.
+
+**Dit is het eindresultaat:**
+
+![TuMiMundo-GoogleChrome2024-05-2112-36-27-Trim-ezgif com-resize](https://github.com/Annevd/pleasurable-ui/assets/144004647/16c23268-3db3-48c2-8f56-813416e7fd24)
