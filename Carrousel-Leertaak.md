@@ -1,4 +1,4 @@
-## 1. Bescrhijving
+## 1. Beschrijving
 
 **Beschrijf in eigen woorden wat dit component is, en wat de core functionaliteit is. Gebruik de demo video om een idee te krijgen:**
 
